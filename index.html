@@ -1,0 +1,189 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Si Cinta, di Awal 2027</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #1b1826 0%, #31273d 55%, #5c3a4d 100%);
+      padding: 20px;
+      overflow-x: hidden;
+      color: #fff;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 230, 235, 0.22);
+      padding: 32px 24px;
+      border-radius: 26px;
+      max-width: 430px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      position: relative;
+      z-index: 2;
+      animation: fadeIn 0.9s ease;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 210, 220, 0.16);
+      color: #f3d5de;
+      border: 1px solid rgba(255, 210, 220, 0.3);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      letter-spacing: 0.5px;
+    }
+    .photo-frame {
+      width: 165px;
+      height: 165px;
+      margin: 4px auto 16px;
+      border-radius: 20px;
+      padding: 5px;
+      background: rgba(255, 220, 230, 0.25);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+    }
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 15px;
+      display: block;
+    }
+    h1 { color: #ffeef2; font-size: 1.55rem; margin-bottom: 12px; line-height: 1.35; }
+    p { color: #efe5e9; line-height: 1.75; font-size: 0.96rem; margin-bottom: 16px; }
+    .sign {
+      font-weight: 600;
+      color: #f6c98e;
+      margin-top: 4px;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .btn {
+      background: linear-gradient(135deg, #c97b8b, #8f475c);
+      color: #fff;
+      border: none;
+      padding: 13px 28px;
+      border-radius: 999px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+    .btn:hover { transform: scale(1.04); }
+    .music-btn {
+      margin-top: 12px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #f3d5de;
+      border: 1px solid rgba(255, 220, 230, 0.3);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    .hidden { display: none; }
+    .emoji { font-size: 2.5rem; margin-bottom: 10px; display: block; animation: pulse 2.4s infinite; }
+    .song-tag { font-size: 0.8rem; color: #d8c3cb; margin-top: 10px; font-style: italic; }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .spark {
+      position: fixed;
+      top: -20px;
+      font-size: 1.2rem;
+      animation: fall linear forwards;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0.8;
+    }
+    @keyframes fall {
+      to { transform: translateY(108vh) rotate(240deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <audio id="bgMusic" loop>
+    <source src="tutur-batin.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="card" id="step1">
+    <span class="badge">✨ Awal Tahun 2027</span>
+    <span class="emoji">🌙</span>
+    <h1>Sampurasun, Si Cinta...</h1>
+    <p>Aa tahu belakangan ini suasana kita lagi nggak mudah. Tapi sebelum tahun berganti, ada sedikit kata jujur yang pengen Aa sampein buat kamu.</p>
+    <button class="btn" onclick="bukaUcapan()">Baca Pelan-Pelan Ya</button>
+    <div class="song-tag">🎵 Putar bersama: Yura Yunita – Tutur Batin</div>
+  </div>
+
+  <div class="card hidden" id="step2">
+    <span class="badge">1 Januari 2027</span>
+    <div class="photo-frame">
+      <img src="foto.jpg" alt="Foto Si Cinta" />
+    </div>
+    <h1>Selamat Tahun Baru, Si Cinta</h1>
+    <p>
+      Hatur nuhun ya sudah bertahan dan nemenin Aa sepanjang tahun kemarin, meski banyak kurangnya dan nggak selalu berjalan mulus.
+      Aa minta maaf kalau selama ini ada sikap atau kata-kata Aa yang pernah bikin kamu capek atau luka.
+    </p>
+    <p>
+      Di awal 2027 ini, Aa nggak mau maksa apa-apa. Aa cuma mau bilang kalau kamu selalu berarti, dan Aa tetap doain yang paling baik buat kesehatan dan bahagiamu.
+      Kalau nanti hati kita sudah sama-sama tenang, semoga kita bisa ngobrol dan mulai ulang pelan-pelan ya, geulis.
+    </p>
+    <p class="sign">— Dari hati, Aa</p>
+    <button class="btn" onclick="hujanBintang()">Kirim Doa Baik ✨</button><br />
+    <button class="music-btn" id="toggleMusic" onclick="aturLagu()">⏸️ Pause Lagu</button>
+  </div>
+
+  <script>
+    const music = document.getElementById('bgMusic');
+    const toggleBtn = document.getElementById('toggleMusic');
+
+    function bukaUcapan() {
+      document.getElementById('step1').classList.add('hidden');
+      document.getElementById('step2').classList.remove('hidden');
+      music.play().catch(() => {
+        toggleBtn.innerText = '▶️ Putar Tutur Batin';
+      });
+      hujanBintang();
+    }
+
+    function aturLagu() {
+      if (music.paused) {
+        music.play();
+        toggleBtn.innerText = '⏸️ Pause Lagu';
+      } else {
+        music.pause();
+        toggleBtn.innerText = '▶️ Putar Tutur Batin';
+      }
+    }
+
+    function hujanBintang() {
+      const icons = ['🤍', '✨', '🌙', '💫'];
+      for (let i = 0; i < 24; i++) {
+        const el = document.createElement('div');
+        el.className = 'spark';
+        el.innerText = icons[Math.floor(Math.random() * icons.length)];
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.animationDuration = (Math.random() * 2.5 + 3.2) + 's';
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 5800);
+      }
+    }
+  </script>
+</body>
+</html>
