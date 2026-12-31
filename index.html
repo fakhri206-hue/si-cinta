@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
@@ -22,7 +22,7 @@
       border: 1px solid rgba(255, 230, 235, 0.22);
       padding: 32px 24px;
       border-radius: 26px;
-      max-width: 430px;
+      max-width: 440px;
       width: 100%;
       text-align: center;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
@@ -43,8 +43,8 @@
       letter-spacing: 0.5px;
     }
     .photo-frame {
-      width: 165px;
-      height: 165px;
+      width: 170px;
+      height: 170px;
       margin: 4px auto 16px;
       border-radius: 20px;
       padding: 5px;
@@ -59,14 +59,22 @@
       border-radius: 15px;
       display: block;
     }
-    h1 { color: #ffeef2; font-size: 1.55rem; margin-bottom: 12px; line-height: 1.35; }
-    p { color: #efe5e9; line-height: 1.75; font-size: 0.96rem; margin-bottom: 16px; }
+    h1 { color: #ffeef2; font-size: 1.5rem; margin-bottom: 14px; line-height: 1.35; }
+    p {
+      color: #efe5e9;
+      line-height: 1.78;
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+      text-align: left;
+    }
+    .center-text { text-align: center; }
     .sign {
       font-weight: 600;
       color: #f6c98e;
-      margin-top: 4px;
+      margin-top: 8px;
       margin-bottom: 20px;
       font-style: italic;
+      text-align: center;
     }
     .btn {
       background: linear-gradient(135deg, #c97b8b, #8f475c);
@@ -74,7 +82,7 @@
       border: none;
       padding: 13px 28px;
       border-radius: 999px;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       font-weight: 600;
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
@@ -93,7 +101,7 @@
     }
     .hidden { display: none; }
     .emoji { font-size: 2.5rem; margin-bottom: 10px; display: block; animation: pulse 2.4s infinite; }
-    .song-tag { font-size: 0.8rem; color: #d8c3cb; margin-top: 10px; font-style: italic; }
+    .song-tag { font-size: 0.8rem; color: #d8c3cb; margin-top: 12px; font-style: italic; }
     @keyframes pulse {
       0%, 100% { transform: scale(1); }
       50% { transform: scale(1.08); }
@@ -118,35 +126,41 @@
 </head>
 <body>
   <audio id="bgMusic" loop>
-    <source src="tutur-batin.mp3" type="audio/mpeg" />
+    <source src="lilin-kecil.mp3" type="audio/mpeg" />
   </audio>
 
   <div class="card" id="step1">
     <span class="badge">✨ Awal Tahun 2027</span>
     <span class="emoji">🌙</span>
     <h1>Sampurasun, Si Cinta...</h1>
-    <p>Aa tahu belakangan ini suasana kita lagi nggak mudah. Tapi sebelum tahun berganti, ada sedikit kata jujur yang pengen Aa sampein buat kamu.</p>
+    <p class="center-text">Aa tahu belakangan ini suasana kita lagi nggak mudah. Tapi di awal tahun yang baru ini, ada sedikit kata jujur yang pengen Aa sampein buat kamu.</p>
     <button class="btn" onclick="bukaUcapan()">Baca Pelan-Pelan Ya</button>
-    <div class="song-tag">🎵 Putar bersama: Yura Yunita – Tutur Batin</div>
+    <div class="song-tag">🎵 Putar bersama: Lilin Kecil</div>
   </div>
 
   <div class="card hidden" id="step2">
     <span class="badge">1 Januari 2027</span>
     <div class="photo-frame">
-      <img src="foto.jpg" alt="Foto Si Cinta" />
+      <img src="IMG-20261231-WA0007.jpg" alt="Foto Si Cinta" />
     </div>
     <h1>Selamat Tahun Baru, Si Cinta</h1>
     <p>
-      Hatur nuhun ya sudah bertahan dan nemenin Aa sepanjang tahun kemarin, meski banyak kurangnya dan nggak selalu berjalan mulus.
-      Aa minta maaf kalau selama ini ada sikap atau kata-kata Aa yang pernah bikin kamu capek atau luka.
+      Hatur nuhun ya sudah bertahan, sabar, dan nemenin Aa sepanjang tahun 2026 kemarin. Aa sadar banget masih banyak kurangnya, masih sering bikin kamu kecewa, dan belum selalu bisa jadi tempat paling nyaman buat kamu bersandar.
     </p>
     <p>
-      Di awal 2027 ini, Aa nggak mau maksa apa-apa. Aa cuma mau bilang kalau kamu selalu berarti, dan Aa tetap doain yang paling baik buat kesehatan dan bahagiamu.
-      Kalau nanti hati kita sudah sama-sama tenang, semoga kita bisa ngobrol dan mulai ulang pelan-pelan ya, geulis.
+      Dari hati yang paling dalam, Aa minta maaf kalau selama ini ada sikap, ego, atau kata-kata Aa yang pernah bikin kamu capek, sedih, atau merasa sendirian. Kamu nggak pernah pantas dapat hal yang bikin hatimu luka.
     </p>
-    <p class="sign">— Dari hati, Aa</p>
-    <button class="btn" onclick="hujanBintang()">Kirim Doa Baik ✨</button><br />
-    <button class="music-btn" id="toggleMusic" onclick="aturLagu()">⏸️ Pause Lagu</button>
+    <p>
+      Di awal 2027 ini, Aa nggak mau buru-buru atau maksa apa-apa. Aa cuma pengen kamu tahu kalau keberadaan kamu selalu berarti banget buat Aa. Semua cerita, tawa, dan proses yang pernah kita lewatin selalu Aa jaga baik-baik.
+    </p>
+    <p>
+      Aa bakal terus doain yang paling baik buat kesehatan, ketenangan, dan bahagiamu di tahun yang baru ini. Semoga segala hal yang lagi kamu usahakan selalu dimudahkan ya, geulis. Dan kalau nanti hati kita sudah sama-sama tenang, semoga kita bisa duduk bareng, ngobrol pelan-pelan, dan belajar jadi lebih baik lagi.
+    </p>
+    <p class="sign">— Selalu tulus dari hati, Aa</p>
+    <div class="center-text">
+      <button class="btn" onclick="hujanBintang()">Kirim Doa Baik ✨</button><br />
+      <button class="music-btn" id="toggleMusic" onclick="aturLagu()">⏸️ Pause Lagu</button>
+    </div>
   </div>
 
   <script>
@@ -157,7 +171,7 @@
       document.getElementById('step1').classList.add('hidden');
       document.getElementById('step2').classList.remove('hidden');
       music.play().catch(() => {
-        toggleBtn.innerText = '▶️ Putar Tutur Batin';
+        toggleBtn.innerText = '▶️ Putar Lilin Kecil';
       });
       hujanBintang();
     }
@@ -168,7 +182,7 @@
         toggleBtn.innerText = '⏸️ Pause Lagu';
       } else {
         music.pause();
-        toggleBtn.innerText = '▶️ Putar Tutur Batin';
+        toggleBtn.innerText = '▶️ Putar Lilin Kecil';
       }
     }
 
